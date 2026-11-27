@@ -26,7 +26,7 @@ Praticar lógica de programação em Python criando um sistema completo com menu
 Projeto individual: escrevi o código, organizei o programa em funções e testei cada opção do menu.
 
 ## Evidências
-![Menu do programa](<img width="1920" height="1080" alt="Captura de tela 2026-11-27 155540" src="https://github.com/user-attachments/assets/94a87d59-391c-420b-b8d6-03dadb808052" />
+![Menu do programa](https://github.com/Daizhno/tabela-de-campeonato/blob/3054793afd30903346e69236aaf79cf71f394aa6/Captura%20de%20tela%202026-11-27%20155540.png)
 )
 
 
